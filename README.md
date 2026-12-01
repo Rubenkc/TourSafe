@@ -13,6 +13,7 @@ https://incident-tracker-1-hw2x.onrender.com/
 - Admin moderation system (approve / decline reports)
 - Status-based filtering (pending, approved, declined)
 - Responsive UI for mobile and desktop
+- Color-coded community map based on their percentage of citywide crime
 
 ## Tech Stack
 
@@ -23,7 +24,12 @@ https://incident-tracker-1-hw2x.onrender.com/
 
 ## Overview
 
-This project focuses on building a full-stack system with clear data flow between the frontend and backend. It includes user authentication, protected routes, and an admin workflow for managing user-generated data.
+TourSafe is a full-stack application with a clear data flow between its frontend, backend, and database. It includes user authentication, protected routes, and an administrative workflow for managing user-generated data. The application also integrates Chicago crime data into a map that visualizes crime distribution across the city’s 77 community areas.
+
+## Planned Improvements
+
+- Automatically refresh crime data on a scheduled interval
+- Maintain a rolling one-year crime dataset
 
 ## Getting Started
 
